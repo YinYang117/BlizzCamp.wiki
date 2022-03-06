@@ -1,28 +1,32 @@
-# Remember-The-Ring
 # MVP List
-A remember the milk clone. Remember the Ring is a website for users to build a to-do list.
+BlizzCamp is a HipCamp clone for fantastical locations.
 
-## New Account Creation, Log in, Log out, and guest
-* Users can sign up, log in, and log out.
-* When a User logins, they are directed to their main page, with their tasks and lists.
+## New Account Creation, Log in, Log out, and guest.
+* A new User can sign up.
+* A User maybe log in.
+* A logged in User maybe log out.
+* A Demo user will be availible that can interact with the site as a logged in User.
 
 ## Host on Heroku
-Hosted on Heroku at https://remember-the-ring-app.herokuapp.com/
+Hosted on Heroku at https://
 
-## Tasks
-* Logged in Users can create a new task
-* Logged in Users can update their tasks
-* Logged in Users can view their tasks
-* Logged in Users can delete their tasks
+## Spots
+* A logged in User can post a new spot.
+* A logged in User can see all their spots.
+* Any User can see all spots that exist.
+* A logged in User can edit their own spots.
+* A logged in User can delete their own spots.
 
-## Lists
-* Logged in Usesr can create a new list
-* Logged in Users can update their lists
-* Logged in Users can view their lists
-* Logged in Users can delete their lists
+## Bookings
+* A logged in User can create a booking for a spot that is availible during their time window.
+* A logged in User can see all the bookings they have with all spots.
+* A logged in User can see all the bookings for spots they have posted / own. 
+* A logged in User may edit their booking, and will have extra dialogue interactions if editing within a week of that booking's start time.
+* A loggin in User may delete (cancel) a booking, and will have extra dialogue interactions if deleting within a week of that booking's start time.
 
-## Search
-* Logged in User can search through their tasks and read the results
 
-## List Summary
-* Logged in User will see how many tasks they have active
+## Reviews
+* Any User can see all Reviews left for a Spot.
+* A logged in User create a review for a Spot (after they've created a booking at that spot, kept it, and the present date is equal to or later than that booking date).
+* A logged in User may edit their Reviews.
+* A logged in User may delete their Reviews.
