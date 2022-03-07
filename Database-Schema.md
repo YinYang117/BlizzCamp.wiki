@@ -50,5 +50,6 @@
 | user_id | integer | not null |
 | spot_id | integer | not null |
 | review | string | not null |
+| rating | integer | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
