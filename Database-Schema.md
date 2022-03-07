@@ -37,6 +37,7 @@
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
 | user_id | integer | not null |
+| spot_id | integer | not null |
 | url | string | |
 | createdAt | timestamp | |
 | updatedAt | timestamp | |
