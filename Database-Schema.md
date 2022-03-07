@@ -14,8 +14,8 @@
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
 | user_id | integer | not null |
-| universe | string | not null |
 | world | string | not null |
+| address | string | not null |
 | description | string | |
 | price | string | |
 | createdAt | timestamp | |
