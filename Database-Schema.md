@@ -3,8 +3,8 @@
 | column name    | data type     | details     |
 |----------------|---------------|-------------|
 | id            | integer      | not null, primary key |
-| username | string | not null |
-| email | string | not null, unique |
+| username | string(30) | not null |
+| email | string(256) | not null, unique |
 | hashed_password | string.binary | not null |
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
@@ -15,11 +15,11 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null |
 | world | string | not null |
-| address | string | not null |
+| location | string | not null |
 | description | string | |
 | price | string | |
-| createdAt | timestamp | |
-| updatedAt | timestamp | |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
 
 ## Bookings
 | column name | data type | details |
@@ -29,8 +29,8 @@
 | spot_id | integer | not null |
 | startDate | datetime | not null |
 | endDate | datetime | not null |
-| createdAt | timestamp | |
-| updatedAt | timestamp | |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
 
 ## Images
 | column name | data type | details |
@@ -38,9 +38,10 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null |
 | spot_id | integer | not null |
-| url | string | |
-| createdAt | timestamp | |
-| updatedAt | timestamp | |
+| url | string | not null |
+| description | string | |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
 
 ## Reviews
 | column name | data type | details |
@@ -49,5 +50,5 @@
 | user_id | integer | not null |
 | spot_id | integer | not null |
 | review | string | not null |
-| createdAt | timestamp | |
-| updatedAt | timestamp | |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
