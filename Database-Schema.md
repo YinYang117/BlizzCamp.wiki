@@ -23,35 +23,14 @@
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 
-## Bookings
-| column name | data type | details |
-|-------------|-----------|---------|
-| id | integer | not null, primary key |
-| user_id | integer | not null |
-| spot_id | integer | not null |
-| startDate | datetime | not null |
-| endDate | datetime | not null |
-| createdAt | timestamp | not null |
-| updatedAt | timestamp | not null |
-
-## Images
-| column name | data type | details |
-|-------------|-----------|---------|
-| id | integer | not null, primary key |
-| user_id | integer | not null |
-| spot_id | integer | not null |
-| url | string | not null |
-| description | string | |
-| createdAt | timestamp | not null |
-| updatedAt | timestamp | not null |
-
 ## Reviews
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
 | user_id | integer | not null |
 | spot_id | integer | not null |
-| review | string | not null |
+| title | string | not null |
+| description | string | not null |
 | rating | integer | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
