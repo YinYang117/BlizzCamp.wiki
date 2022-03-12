@@ -3,8 +3,8 @@
 | column name    | data type     | details     |
 |----------------|---------------|-------------|
 | id            | integer      | not null, primary key |
-| username | string(30) | not null |
-| email | string(256) | not null, unique |
+| username | string(4-60) | not null |
+| email | string(7-256) | not null, unique |
 | hashed_password | string.binary | not null |
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
@@ -14,10 +14,12 @@
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
 | user_id | integer | not null |
-| world | string | not null |
-| location | string | not null |
+| world | string(2-60) | not null |
+| location | string(4-256) | not null |
+| mainImage | string(4-256) | not null |
+| mainImageAlt | string(2-256) | not null |
 | description | string | |
-| price | string | |
+| price | string(1-256) | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 
